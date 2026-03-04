@@ -130,4 +130,57 @@ header.sticky-nav {
 }
 
 .btn-outline:hover {
-    background-color: var(--primary
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* Components */
+.bg-forest {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.bg-forest h2 {
+    color: var(--white);
+}
+
+.bg-forest p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.card {
+    background: var(--white);
+    border: 1px solid var(--gray-border);
+    padding: 2.5rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* FAQ */
+.faq-item {
+    border-bottom: 1px solid var(--gray-border);
+    padding: 2rem 0;
+}
+
+.faq-answer {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 800px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 4rem 0;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+}
