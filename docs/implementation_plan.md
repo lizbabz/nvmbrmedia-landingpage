@@ -56,6 +56,28 @@ Pivoting the Nvmbr Media landing page to a systems-driven, SEO-heavy architectur
 - **Hero Spacing**: Reduce `.hero-split` padding from `8rem 0 6rem` to `4rem 0 3rem`.
 - **Component Gaps**: Reduce large margins on section headers and centered utility blocks.
 
+---
+
+### Mobile Responsiveness & Layout Refactor
+
+#### [index.css](file:///Users/oyin/Desktop/Website Projects - Antigravity/Nvmbr Media Landing Page/index.css)
+- **Responsive Navigation**: 
+  - Convert sticky header into a mobile-friendly layout (stacking or hiding links).
+  - Reduce logo and nav font sizes for small screens.
+- **Fluid Typography**:
+  - Implement more aggressive `clamp()` values for `h1` and `h2` to prevent overflow.
+- **Stackable Grids**:
+  - Update all `grid-template-columns` to use `1fr` below `768px`.
+  - Fix `.hero-split`, `.problem-grid`, `.phase-grid`, and `.results-grid` (needs to be created) to stack vertically.
+- **Component Polish**:
+  - Adjust padding and margins for mobile screens (already started, but needs more granular control).
+  - Ensure `.hero-visual` and images responsive sizing.
+
+#### [index.html](file:///Users/oyin/Desktop/Website Projects - Antigravity/Nvmbr Media Landing Page/index.html)
+- **Semantic Structure**: 
+  - Ensure all inline styles that interfere with responsiveness are moved to CSS or wrapped in media queries.
+  - Simplify mobile header content (consider hiding minor nav links like "System").
+
 ## Verification Plan
 
 ### Manual Verification

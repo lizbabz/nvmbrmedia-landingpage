@@ -103,15 +103,18 @@
 <body>
 
     <header class="sticky-nav">
-        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
-            <a href="#"
+        <div class="container mobile-nav-container"
+            style="display: flex; justify-content: space-between; align-items: center;">
+            <a href="#" class="logo"
                 style="font-size: 1.5rem; font-weight: 800; color: var(--primary); letter-spacing: -0.05em;">NVMBR
                 MEDIA</a>
-            <div style="display: flex; gap: 2rem; align-items: center;">
-                <a href="#how" style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">System</a>
-                <a href="#who" style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">Who We Serve</a>
+            <div class="nav-links" style="display: flex; gap: 2rem; align-items: center;">
+                <a href="#how" class="nav-link-desktop"
+                    style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">System</a>
+                <a href="#who" class="nav-link-desktop"
+                    style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">Who We Serve</a>
                 <a href="https://calendly.com/nvmbrmedia/clinic-patient-acquisition-strategy-call"
-                    class="btn btn-orange" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Book
+                    class="btn btn-orange nav-cta" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Book
                     Strategy Call</a>
             </div>
         </div>
@@ -342,7 +345,7 @@
                 <p style="color: var(--text-muted);">Real-world performance metrics from our infrastructure partners.
                 </p>
             </center>
-            <div
+            <div class="results-grid"
                 style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: center;">
                 <div class="card">
                     <p style="font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem;">243</p>
@@ -371,7 +374,7 @@
 
     <section id="diff" class="section-padding bg-forest">
         <div class="container">
-            <div
+            <div class="diff-split"
                 style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 4rem; align-items: center;">
                 <div>
                     <h2>Why Nvmbr Media Is Different</h2>
