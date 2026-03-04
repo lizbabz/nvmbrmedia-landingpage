@@ -40,17 +40,22 @@
             padding: 8rem 0 6rem;
         }
 
-        .widget-placeholder {
-            background: var(--gray-light);
-            border: 2px dashed var(--gray-border);
-            height: 500px;
+        .hero-visual {
+            background: var(--white);
+            border: 1px solid var(--gray-border);
             border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-muted);
-            text-align: center;
-            padding: 2rem;
+            overflow: hidden;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transition: transform 0.5s ease;
+        }
+
+        .hero-visual:hover {
+            transform: scale(1.02);
+        }
+
+        .hero-visual img {
+            width: 100%;
+            display: block;
         }
 
         .problem-grid {
@@ -127,11 +132,9 @@
                     </div>
                 </div>
                 <div class="hero-widget">
-                    <div class="widget-placeholder">
-                        <div>
-                            <p style="font-weight: 700; color: var(--black);">Scheduling Widget Placement</p>
-                            <p style="font-size: 0.9rem;">(Calendly / HighLevel Embed Goes Here)</p>
-                        </div>
+                    <div class="hero-visual">
+                        <img src="file:///Users/oyin/.gemini/antigravity/brain/b70a52d3-e926-4419-b367-2ce3998ecbbf/predictable_growth_dashboard_mockup_1772605718746.png"
+                            alt="The Predictable Growth Engine Dashboard">
                     </div>
                 </div>
             </div>
@@ -173,7 +176,7 @@
     <section id="how" class="section-padding">
         <div class="container">
             <center>
-                <h2>The The Predictable Growth Engine™</h2>
+                <h2>The Predictable Growth Engine™</h2>
                 <p style="max-width: 700px; margin: 0 auto;">A complete 4-phase transformation of your practice's
                     patient acquisition engine.</p>
             </center>
@@ -345,7 +348,7 @@
                 <div class="card">
                     <p style="font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem;">243</p>
                     <p style="font-weight: 700;">Booked Consultations</p>
-                    <p style="font-size: 0.9rem; color: var(--text-muted);">Average in first 30 days of deployment</p>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Average in first 90 days of deployment</p>
                 </div>
                 <div class="card">
                     <p style="font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem;">+85%</p>
