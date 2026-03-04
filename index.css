@@ -84,7 +84,7 @@ a {
 }
 
 .section-padding {
-    padding: 6rem 0;
+    padding: 4rem 0;
 }
 
 /* Sticky Header */
@@ -226,7 +226,7 @@ header.sticky-nav {
 /* Mobile */
 @media (max-width: 768px) {
     .section-padding {
-        padding: 4rem 0;
+        padding: 3rem 0;
     }
 
     .btn {

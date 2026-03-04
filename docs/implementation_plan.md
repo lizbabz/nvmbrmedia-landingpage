@@ -44,6 +44,18 @@ Pivoting the Nvmbr Media landing page to a systems-driven, SEO-heavy architectur
 - **Schema**: JSON-LD boilerplate placeholder for Service/Organization markup.
 - **Mobile**: Full responsive refactor for mobile-first scanning.
 
+---
+
+### Visual Polish & Spacing
+
+#### [index.css](file:///Users/oyin/Desktop/Website Projects - Antigravity/Nvmbr Media Landing Page/index.css)
+- **Section Padding**: Reduce `.section-padding` from `6rem 0` to `4rem 0` for a more compact experience.
+- **Mobile Spacing**: Adjust mobile padding for tighter vertical flow.
+
+#### [index.html](file:///Users/oyin/Desktop/Website Projects - Antigravity/Nvmbr Media Landing Page/index.html)
+- **Hero Spacing**: Reduce `.hero-split` padding from `8rem 0 6rem` to `4rem 0 3rem`.
+- **Component Gaps**: Reduce large margins on section headers and centered utility blocks.
+
 ## Verification Plan
 
 ### Manual Verification

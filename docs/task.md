@@ -19,6 +19,7 @@
 - [x] Technical SEO & CRO Polish (Sticky Header, Metadata, Schema) <!-- id: 30 -->
 - [x] Refine Content Subtlety (Remove overt SEO labels) <!-- id: 32 -->
 - [x] Implement Interactive SEO Blocks (Accordions) <!-- id: 33 -->
-- [/] Hero Visual Refinement (Replace placeholder with Dashboard) <!-- id: 36 -->
+- [x] Hero Visual Refinement (Replace placeholder with Dashboard) <!-- id: 36 -->
 - [x] Rebrand to The Predictable Growth Engine™ <!-- id: 35 -->
+- [/] Spacing Optimization (Reduce excessive padding) <!-- id: 37 -->
 - [ ] Final Verification and Walkthrough <!-- id: 31 -->
