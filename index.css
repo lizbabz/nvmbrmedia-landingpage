@@ -173,6 +173,56 @@ header.sticky-nav {
     max-width: 800px;
 }
 
+/* Accordion / Details */
+.seo-accordion {
+    border-bottom: 1px solid var(--gray-border);
+    padding: 1rem 0;
+}
+
+.seo-accordion summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.seo-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.seo-accordion summary::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: var(--accent);
+    transition: transform 0.3s ease;
+}
+
+.seo-accordion[open] summary::after {
+    content: '-';
+}
+
+.accordion-content {
+    padding: 0 0 1.5rem;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 /* Mobile */
 @media (max-width: 768px) {
     .section-padding {
