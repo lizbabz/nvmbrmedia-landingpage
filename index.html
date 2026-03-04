@@ -4,196 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nvmbr Media | Luxury Acquisition for Wellness Authorities</title>
+    <title>Predictable Patient Growth for Medspas & Specialty Clinics | Nvmbr Media</title>
     <meta name="description"
-        content="Premium patient acquisition for specialized health providers. Scalable growth systems for regenerative therapy and functional medicine.">
+        content="Nvmbr Media specializing in patient acquisition and revenue growth for medspas, aesthetic clinics, and private practices. Implement the Always Booked Growth System™.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="index.css">
 
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Nvmbr Media",
+      "url": "https://www.nvmbrmedia.com",
+      "logo": "https://www.nvmbrmedia.com/assets/logo.png",
+      "description": "Patient Acquisition & Growth Infrastructure Partner for Medspas, Aesthetic, and Specialty Clinics.",
+      "sameAs": [
+        "https://www.linkedin.com/company/nvmbrmedia"
+      ]
+    }
+    </script>
+
     <style>
-        /* Modern Luxury Overrides */
-        nav {
-            height: 70px;
+        /* Specific Page Enhancements */
+        .hero-split {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            padding: 8rem 0 6rem;
+        }
+
+        .widget-placeholder {
+            background: var(--gray-light);
+            border: 2px dashed var(--gray-border);
+            height: 500px;
+            border-radius: 12px;
             display: flex;
             align-items: center;
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-        }
-
-        .logo {
-            font-family: var(--font-heading);
-            font-size: 1.4rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            font-weight: 700;
-        }
-
-        .hero {
-            padding: 10rem 0 6rem;
-            background-color: var(--white);
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            margin-bottom: 1.5rem;
-            max-width: 900px;
-            margin-inline: auto;
-            line-height: 1.1;
-        }
-
-        .hero p {
-            font-size: 1.15rem;
+            justify-content: center;
             color: var(--text-muted);
-            max-width: 650px;
-            margin: 0 auto 2.5rem;
+            text-align: center;
+            padding: 2rem;
         }
 
-        .hero-banner {
-            width: 100%;
-            max-width: 1100px;
-            margin: 3rem auto 0;
-            border-radius: 4px;
-            overflow: hidden;
-            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.1);
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
         }
 
-        .hero-banner img {
-            width: 100%;
+        .phase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .phase-card {
+            background: var(--white);
+            padding: 2rem;
+            border-left: 4px solid var(--accent);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .phase-num {
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
             display: block;
         }
 
-        /* Problem Section */
-        .grid-header {
-            max-width: 700px;
-            margin-bottom: 4rem;
-        }
-
-        .luxury-card {
-            padding: 2.5rem;
-            background: var(--white);
-            border: 1px solid var(--border);
-            transition: all 0.4s ease;
-        }
-
-        .luxury-card:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-        }
-
-        .luxury-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .luxury-card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        /* Method Section */
-        .method-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-            margin-bottom: 6rem;
-        }
-
-        .method-row:nth-child(even) {
-            direction: rtl;
-        }
-
-        .method-row:nth-child(even) .method-content {
-            direction: ltr;
-        }
-
-        .method-content h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        /* Branding Strip */
-        .branding-strip {
-            background: var(--bg-accent);
-            padding: 3rem 0;
-            text-align: center;
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .branding-strip p {
-            text-transform: uppercase;
-            letter-spacing: 0.3em;
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-bottom: 2rem;
-        }
-
-        .logo-row {
-            display: flex;
-            justify-content: center;
-            gap: 4rem;
-            opacity: 0.6;
-            flex-wrap: wrap;
-        }
-
-        .logo-row span {
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            font-weight: 700;
-        }
-
-        /* FAQ */
-        .faq-grid {
-            margin-top: 3rem;
-            border-top: 1px solid var(--border);
-        }
-
-        .faq-box {
-            padding: 2rem 0;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .faq-box h4 {
-            font-size: 1.2rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .cta-section {
-            background: var(--bg-accent);
-            text-align: center;
-            padding: 6rem 0;
-        }
-
-        .badge {
-            display: inline-block;
-            text-transform: uppercase;
-            letter-spacing: 0.2em;
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--primary);
-            margin-bottom: 1rem;
-        }
-
-        @media (max-width: 768px) {
-            .method-row {
+        @media (max-width: 1024px) {
+            .hero-split {
                 grid-template-columns: 1fr;
-                gap: 2rem;
-                margin-bottom: 4rem;
+                text-align: center;
+                padding: 4rem 0;
             }
 
-            .hero h1 {
-                font-size: 2.25rem;
+            .hero-split .btn-group {
+                justify-content: center;
             }
         }
     </style>
@@ -201,138 +97,144 @@
 
 <body>
 
-    <nav class="glass-nav">
-        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-            <a href="#" class="logo">Nvmbr<span></span></a>
-            <a href="#book" class="btn btn-primary"
-                style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Consultation</a>
-        </div>
-    </nav>
-
-    <header class="hero">
-        <div class="container">
-            <span class="badge">Performance & Prestige</span>
-            <h1 class="text-gradient">Acquisition Systems for the World's Leading Wellness Authorities.</h1>
-            <p>We partner with specialized providers to build predictable scaling engines that match their clinical
-                excellence with marketing authority.</p>
-            <div style="display: flex; gap: 1rem; justify-content: center;">
-                <a href="#book" class="btn btn-primary">Partner With Us</a>
-                <a href="#method" class="btn btn-outline">Our Methodology</a>
-            </div>
-
-            <div class="hero-banner">
-                <img src="assets/luxury-hero.png" alt="Luxury Wellness Clinical Environment">
+    <header class="sticky-nav">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <a href="#"
+                style="font-size: 1.5rem; font-weight: 800; color: var(--primary); letter-spacing: -0.05em;">NVMBR
+                MEDIA</a>
+            <div style="display: flex; gap: 2rem; align-items: center;">
+                <a href="#how" style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">System</a>
+                <a href="#who" style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">Who We Serve</a>
+                <a href="#book" class="btn btn-orange" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Book
+                    Strategy Call</a>
             </div>
         </div>
     </header>
 
-    <section id="problem" class="section-padding" style="background: var(--bg-accent);">
+    <section class="hero section-padding">
+        <div class="container">
+            <div class="hero-split">
+                <div class="hero-content">
+                    <h1>Predictable Patient Growth for Medspas, Aesthetic & Private Clinics</h1>
+                    <p style="font-size: 1.25rem; margin: 1.5rem 0 2.5rem; color: var(--text-muted);">We design and
+                        implement high-converting acquisition systems that attract qualified patients, increase booked
+                        consultations, and turn visibility into measurable revenue.</p>
+                    <div class="btn-group" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="#book" class="btn btn-orange">Book Your Growth Strategy Call</a>
+                        <a href="#results" class="btn btn-outline" style="border-width: 2px;">View Case Studies</a>
+                    </div>
+                </div>
+                <div class="hero-widget">
+                    <div class="widget-placeholder">
+                        <div>
+                            <p style="font-weight: 700; color: var(--black);">Scheduling Widget Placement</p>
+                            <p style="font-size: 0.9rem;">(Calendly / HighLevel Embed Goes Here)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="section-padding bg-forest">
+        <div class="container">
+            <center style="max-width: 800px; margin: 0 auto;">
+                <h2>Most Clinics Don’t Have a Marketing Problem. They Have a Systems Problem.</h2>
+            </center>
+            <div class="problem-grid">
+                <div class="card"
+                    style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: white;">
+                    <h3 style="color: var(--accent);">Inconsistent Bookings</h3>
+                    <p>Stop playing the "referral lottery." We install a predictable dial that you can turn up to
+                        generate booked consultations on demand.</p>
+                </div>
+                <div class="card"
+                    style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: white;">
+                    <h3 style="color: var(--accent);">Rising Cost Per Lead</h3>
+                    <p>Generic agencies focus on clicks. We focus on acquisition infrastructure that lowers CAC through
+                        pre-qualification and automation.</p>
+                </div>
+                <div class="card"
+                    style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: white;">
+                    <h3 style="color: var(--accent);">Broken Follow-up</h3>
+                    <p>Leads are useless without immediate speed-to-lead. Our systems automate the "chase" so your staff
+                        only speaks to ready-to-book patients.</p>
+                </div>
+            </div>
+            <center style="margin-top: 4rem;">
+                <a href="#how" style="color: var(--accent); font-weight: 700; font-size: 1.25rem;">See How Our System
+                    Works →</a>
+            </center>
+        </div>
+    </section>
+
+    <section id="how" class="section-padding">
         <div class="container">
             <center>
-                <div class="grid-header">
-                    <h2>Transcending the Growth Ceiling</h2>
-                    <p>Exceptional medicine deserves exceptional demand. We bridge the gap between world-class clinical
-                        results and a predictable pipeline of high-value patients.</p>
-                </div>
+                <h2>The Always Booked Growth System™</h2>
+                <p style="max-width: 700px; margin: 0 auto;">A complete 4-phase transformation of your practice's
+                    patient acquisition engine.</p>
             </center>
 
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
-                <div class="luxury-card">
-                    <h3>The Referral Trap</h3>
-                    <p>Relying on word-of-mouth is passive. We install an active growth lever that you can scale with
-                        total predictability.</p>
+            <div class="phase-grid">
+                <div class="phase-card">
+                    <span class="phase-num">Phase 1</span>
+                    <h3>Audit & Growth Diagnosis</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);">We deconstruct your current funnel,
+                        capacity, and average patient value to identify exactly where revenue is leaking.</p>
                 </div>
-                <div class="luxury-card">
-                    <h3>The Authority Gap</h3>
-                    <p>Your digital presence must command the same respect as your surgical suite. We align your brand
-                        with your expertise.</p>
+                <div class="phase-card">
+                    <span class="phase-num">Phase 2</span>
+                    <h3>Infrastructure Build</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);">Implementation of high-converting landing
+                        pages and automated nurturing sequences to pre-qualify every inquiry.</p>
                 </div>
-                <div class="luxury-card">
-                    <h3>Patient Quality</h3>
-                    <p>We don't bring leads; we bring partners in health. Our systems pre-qualify patients for your
-                        high-ticket protocols.</p>
+                <div class="phase-card">
+                    <span class="phase-num">Phase 3</span>
+                    <h3>Patient Acquisition Deployment</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);">Launching laser-targeted paid campaigns
+                        across Google and Meta to drive high-intent patient traffic immediately.</p>
+                </div>
+                <div class="phase-card">
+                    <span class="phase-num">Phase 4</span>
+                    <h3>Optimization & Scale</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);">Continuous monitoring of ROI and revenue
+                        metrics to aggressively scale what works and cut wasted spend.</p>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <section id="method" class="section-padding">
-        <div class="container">
-            <div class="method-row">
-                <div class="method-content">
-                    <span class="badge">Phase 01</span>
-                    <h2>Precision Targeting</h2>
-                    <p>We deploy laser-focused acquisition campaigns targeting patients seeking specialized
-                        solutions—from bio-identical hormones to regenerative aesthetics.</p>
-                </div>
-                <div style="background: #eee; height: 300px; border-radius: 4px;"></div>
-            </div>
-
-            <div class="method-row">
-                <div class="method-content">
-                    <span class="badge">Phase 02</span>
-                    <h2>Trust-Built Funnels</h2>
-                    <p>Architecture matters. We build sophisticated multi-step patient experiences that educate,
-                        disqualify the wrong fits, and secure treatment commitments.</p>
-                </div>
-                <div style="background: #eee; height: 300px; border-radius: 4px;"></div>
-            </div>
-        </div>
-    </section>
-
-    <div class="branding-strip">
-        <div class="container">
-            <p>Trusted by Elite Practices</p>
-            <div class="logo-row">
-                <span>LUMINA</span>
-                <span>ZENITH</span>
-                <span>AURA</span>
-                <span>PULSE</span>
-                <span>NOVA</span>
-            </div>
-        </div>
-    </div>
-
-    <section id="faq" class="section-padding">
-        <div class="container" style="max-width: 800px;">
-            <center>
-                <h2>Inquiries</h2>
+            <center style="margin-top: 5rem;">
+                <a href="#book" class="btn btn-orange">Start Your Diagnosis Today</a>
             </center>
-            <div class="faq-grid">
-                <div class="faq-box">
-                    <h4>Who is this for?</h4>
-                    <p style="color: var(--text-muted); font-size: 0.95rem;">Specialized health authorities and wellness
-                        brands offering high-value, evidence-based treatments who are ready to scale beyond $100k/mo.
-                    </p>
-                </div>
-                <div class="faq-box">
-                    <h4>Do you handle the creative?</h4>
-                    <p style="color: var(--text-muted); font-size: 0.95rem;">Yes. We handle everything from high-end
-                        copy to funnel design and technical automation, ensuring a seamless patient experience.</p>
-                </div>
-            </div>
         </div>
     </section>
 
-    <section id="book" class="cta-section">
+    <section id="who" class="section-padding"
+        style="background: var(--gray-light); border-top: 1px solid var(--gray-border); border-bottom: 1px solid var(--gray-border);">
         <div class="container">
-            <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">Ready to Scale?</h2>
-            <p style="margin-bottom: 2.5rem; color: var(--text-muted);">Reserve a private consultation to discuss your
-                practice's growth potential.</p>
-            <a href="https://calendly.com/nvmbrmedia/clinic-patient-acquisition-strategy-call" class="btn btn-primary"
-                style="padding: 1rem 3rem;">Request Consultation</a>
-        </div>
-    </section>
+            <center style="margin-bottom: 5rem;">
+                <span
+                    style="text-transform: uppercase; letter-spacing: 0.1em; color: var(--primary); font-weight: 700;">Market
+                    Expertise</span>
+                <h2>Scalable Growth Infrastructure for Every High-Value Specialty</h2>
+            </center>
 
-    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--border);">
-        <div class="container">
-            <div class="logo" style="margin-bottom: 1rem;">Nvmbr</div>
-            <p style="font-size: 0.9rem; color: var(--text-muted);">Acquisition for the Elite. Built for Wellness.</p>
-            <p style="margin-top: 2rem; font-size: 0.8rem; color: var(--text-muted); opacity: 0.5;">© 2026 Nvmbr Media
-                Inc.</p>
-        </div>
-    </footer>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 4rem;">
+                <div>
+                    <h3>Medspa Marketing & Patient Acquisition</h3>
+                    <p style="font-size: 1rem; color: var(--text-muted);">In the competitive landscape of medical
+                        aesthetics, generic medspa marketing is no longer sufficient. Our specialized medspa patient
+                        acquisition systems are designed to showcase the clinical excellence of your non-surgical
+                        treatments. We focus on high-intent patient targeting for procedures like neuromodulators,
+                        dermal fillers, and advanced skin rejuvenation. By implementing the Always Booked Growth
+                        System™, we ensure a steady stream of booked consultations and a measurable increase in your
+                        practice's monthly recurring revenue. Our data-driven approach allows you to scale your medspa
+                        with total predictability, moving away from inconsistent word-of-mouth and into a position of
+                        market authority.</p>
+                </div>
 
-</body>
-
-</html>
+                <div>
+                    <h3>Cosmetic & Aesthetic Clinic Marketing</h3>
+                    <p style="font-size: 1rem; color: var(--text-muted);">Attracting patients for surgical and
+                        non-surgical cosmetic procedures requires a nuanced acquisition strategy that builds immediate
+          
