@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css?v=1.1">
 
     <!-- Structured Data (Schema.org) -->
     <script type="application/ld+json">
@@ -103,19 +103,20 @@
 <body>
 
     <header class="sticky-nav">
-        <div class="container mobile-nav-container"
-            style="display: flex; justify-content: space-between; align-items: center;">
-            <a href="#" class="logo"
-                style="font-size: 1.5rem; font-weight: 800; color: var(--primary); letter-spacing: -0.05em;">NVMBR
-                MEDIA</a>
-            <div class="nav-links" style="display: flex; gap: 2rem; align-items: center;">
-                <a href="#how" class="nav-link-desktop"
-                    style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">System</a>
-                <a href="#who" class="nav-link-desktop"
-                    style="font-weight: 600; color: var(--text-main); font-size: 0.95rem;">Who We Serve</a>
+        <div class="container mobile-nav-container">
+            <a href="#" class="logo">NVMBR MEDIA</a>
+
+            <div class="menu-toggle" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav-links" id="nav-menu">
+                <a href="#how" class="nav-link-item">System</a>
+                <a href="#who" class="nav-link-item">Who We Serve</a>
                 <a href="https://calendly.com/nvmbrmedia/clinic-patient-acquisition-strategy-call"
-                    class="btn btn-orange nav-cta" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Book
-                    Strategy Call</a>
+                    class="btn btn-orange nav-cta">Book Strategy Call</a>
             </div>
         </div>
     </header>
@@ -131,7 +132,7 @@
                     <div class="btn-group" style="display: flex; gap: 1rem; flex-wrap: wrap;">
                         <a href="https://calendly.com/nvmbrmedia/clinic-patient-acquisition-strategy-call"
                             class="btn btn-orange">Book Your Growth Strategy Call</a>
-                        <a href="#results" class="btn btn-outline" style="border-width: 2px;">View Case Studies</a>
+                        <a href="#case-studies" class="btn btn-outline" style="border-width: 2px;">View Case Studies</a>
                     </div>
                 </div>
                 <div class="hero-widget">
@@ -339,7 +340,7 @@
 
 
     <section id="results" class="section-padding">
-        <div class="container">
+        <div class="container" id="results-target">
             <center style="margin-bottom: 4rem;">
                 <h2>Results That Speak in Revenue</h2>
                 <p style="color: var(--text-muted);">Real-world performance metrics from our infrastructure partners.
@@ -367,6 +368,92 @@
                     </p>
                     <p style="font-weight: 700;">Revenue Generated</p>
                     <p style="font-size: 0.9rem; color: var(--text-muted);">Tracked across our partner network</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="case-studies" class="section-padding" style="background: var(--white);">
+        <div class="container">
+            <center style="margin-bottom: 4rem;">
+                <span
+                    style="text-transform: uppercase; letter-spacing: 0.1em; color: var(--primary); font-weight: 700;">Evidence
+                    of Excellence</span>
+                <h2>Growth & Expansion Proof</h2>
+                <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted);">We don't just deliver leads; we
+                    build the infrastructure that allows businesses to scale, hire, and dominate their local markets.
+                </p>
+            </center>
+
+            <div class="case-grid"
+                style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); max-width: 1000px; margin: 3rem auto 0;">
+                <!-- Case 1: Crowland Medical Centre -->
+                <div class="card case-card">
+                    <span class="case-tag">Medical Clinic</span>
+                    <h3>Crowland Medical Centre</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.25rem;"><strong>The
+                            Challenge:</strong> A brand new facility with zero digital presence and completely empty
+                        physician panels required immediate patient demand.</p>
+
+                    <div class="metric-pill-grid">
+                        <div class="metric-pill">
+                            <span class="metric-value">400+</span>
+                            <span class="metric-label">Monthly Interactions</span>
+                        </div>
+                        <div class="metric-pill">
+                            <span class="metric-value">195</span>
+                            <span class="metric-label">Patient Calls/Mo</span>
+                        </div>
+                        <div class="metric-pill">
+                            <span class="metric-value">983</span>
+                            <span class="metric-label">Google Searches</span>
+                        </div>
+                        <div class="metric-pill">
+                            <span class="metric-value">203K</span>
+                            <span class="metric-label">Social Views</span>
+                        </div>
+                    </div>
+
+                    <p
+                        style="font-size: 0.9rem; background: #FFF5F0; padding: 1rem; border-radius: 6px; border-left: 3px solid var(--accent); margin-bottom: 1.5rem;">
+                        <strong>Outcome:</strong> Doctor reached full capacity within months, leading the clinic to hire
+                        an additional physician to meet demand.
+                    </p>
+                </div>
+
+                <!-- Case 2: Misschiefaesthetics Studio -->
+                <div class="card case-card" style="border-top-color: var(--accent);">
+                    <span class="case-tag" style="background: rgba(249, 139, 69, 0.1); color: var(--accent);">Aesthetic
+                        Studio</span>
+                    <h3>Misschiefaesthetics Studio</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.25rem;"><strong>The
+                            Challenge:</strong> Inconsistent consultation bookings and a high cost-per-lead for
+                        high-ticket permanent makeup procedures.</p>
+
+                    <div class="metric-pill-grid">
+                        <div class="metric-pill">
+                            <span class="metric-value">$41,500</span>
+                            <span class="metric-label">Revenue Generated</span>
+                        </div>
+                        <div class="metric-pill">
+                            <span class="metric-value">2,000+</span>
+                            <span class="metric-label">Qualified Leads</span>
+                        </div>
+                        <div class="metric-pill">
+                            <span class="metric-value">x7</span>
+                            <span class="metric-label">ROI Delivered</span>
+                        </div>
+                        <div class="metric-pill">
+                            <span class="metric-value">125</span>
+                            <span class="metric-label">Clients Acquired</span>
+                        </div>
+                    </div>
+
+                    <p
+                        style="font-size: 0.9rem; background: #F0F9F4; padding: 1rem; border-radius: 6px; border-left: 3px solid var(--primary); margin-bottom: 1.5rem;">
+                        <strong>Outcome:</strong> A 35-day sprint resulted in a fully booked calendar and massive ROI on
+                        initial patient acquisition spend.
+                    </p>
                 </div>
             </div>
         </div>
@@ -527,6 +614,27 @@
         </div>
     </footer>
 
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link-item, .nav-cta');
+
+            menuBtn.addEventListener('click', function () {
+                menuBtn.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    menuBtn.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+        });
+    </script>
 </body>
 
 
